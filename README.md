@@ -17,17 +17,13 @@ Smart Backend: Uses C++ for logic and JSON for efficient data transfer.
 See the algorithms in action:
 
 Uniform Cost Search (UCS)
-
+![UCS Result](Images/UCS.png)
 Breadth-First Search (BFS)
-
-
-
-
-
+![BFS Result](Images/BFS.png)
 Depth-First Search (DFS)
-
+![DFS Result](Images/DFS.png)
 Iterative Deepening (IDFS)
-
+![IDFS Result](Images/IDFS.png)
 
 
 
@@ -35,6 +31,7 @@ Iterative Deepening (IDFS)
 📊 Comparison Analysis
 
 Below is my custom comparison table analyzing the performance (Time, Edges, Cost) of each algorithm based on the generated graph data.
+![TABLE](Images/TableComparsion.png)
 
 🛠️ Tech Stack
 
