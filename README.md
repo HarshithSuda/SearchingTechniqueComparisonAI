@@ -62,4 +62,4 @@ Add animation delay to watch the "search frontier" expand step-by-step.
 Author
 
 Harshith Suda
-Connect with me on GitHub & LinkedIn
+Connect with me on [GitHub](https://github.com/HarshithSuda) & [LinkedIn](https://www.linkedin.com/in/harshith-suda-826155351/)
