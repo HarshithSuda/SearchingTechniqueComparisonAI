@@ -31,7 +31,7 @@ Iterative Deepening (IDFS)
 📊 Comparison Analysis
 
 Below is my custom comparison table analyzing the performance (Time, Edges, Cost) of each algorithm based on the generated graph data.
-![TABLE](Images/TableComparsion.png)
+![TABLE](Images/TableComparison.png)
 
 🛠️ Tech Stack
 
